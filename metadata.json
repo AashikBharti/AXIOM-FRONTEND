@@ -1,0 +1,5 @@
+{
+  "name": "Axiom Pro Clone",
+  "description": "A high-fidelity responsive header clone of the Axiom Pro interface using React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
